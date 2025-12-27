@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+spacy
+scikit-learn
+PyPDF2
+python-docx
+passlib[bcrypt]
+python-dotenv
